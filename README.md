@@ -2,9 +2,8 @@
 
 ## About Me:
 
-
-AI Specialist focused on NLP and Machine Learning, with hands-on experience from an industry internship. 
-Turning messy text data into practical insights.
+AI Specialist focused on NLP and Machine Learning, with hands-on experience from an industry internship.<br>
+Turning messy text data into practical insights.<br>
 Based in Italy.
 
 - 🌍 Languages: 🇮🇹 Italian (native) · 🇬🇧 English (C1) · 🇪🇸 Spanish (C1) · 🇩🇪 German (B2)
