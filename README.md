@@ -7,7 +7,9 @@ AI Specialist focused on NLP and Machine Learning, with hands-on experience from
 Turning messy text data into practical insights.
 Based in Italy.
 
-- Featured project: [IT Support Ticket Classification with NLP](https://github.com/Alessiafella/nlp-ticket-classification)
+- 🔭 Featured projects:
+  - [IT Support Ticket Classification with NLP](https://github.com/Alessiafella/nlp-ticket-classification): BOW vs TF-IDF vs SBERT, clustering and classification on 47k IT tickets
+  - [Ask Culpeper](https://github.com/Alessiafella/ask-culpeper): multilingual RAG chatbot on a 17th-century herbal, with hybrid retrieval, safety guardrails and systematic evaluation
 - Languages I speak: Italian · English · Spanish · German
 
 ## 🌐 Socials:
