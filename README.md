@@ -10,7 +10,7 @@ Based in Italy.
 - 🔭 Featured projects:
   - [IT Support Ticket Classification with NLP](https://github.com/Alessiafella/nlp-ticket-classification): BOW vs TF-IDF vs SBERT, clustering and classification on 47k IT tickets
   - [Ask Culpeper](https://github.com/Alessiafella/ask-culpeper): multilingual RAG chatbot on a 17th-century herbal, with hybrid retrieval, safety guardrails and systematic evaluation
-- Languages I speak: Italian · English · Spanish · German
+- 🌍 Languages: 🇮🇹 Italian (native) · 🇬🇧 English (C1) · 🇪🇸 Spanish (C1) · 🇩🇪 German (B2)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alessia-fella-10a0652b6/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alessiafell4@gmail.com)
