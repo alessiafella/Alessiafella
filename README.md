@@ -12,7 +12,7 @@ Based in Italy.
 - 🔭 Featured projects:
   - [IT Support Ticket Classification with NLP](https://github.com/Alessiafella/nlp-ticket-classification)
   - [Ask Culpeper](https://github.com/Alessiafella/ask-culpeper)
-  - [Local Digital Audit](https://github.com/Alessiafella/local-digital-audit-case-study): anonymised marketing analytics case study, from search data and Google Trends to a sales proposal, with lead scoring on 86 prospects
+  - [Local Digital Audit](https://github.com/Alessiafella/local-digital-audit-case-study)
 
 
 ## 🌐 Socials:
