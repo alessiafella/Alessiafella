@@ -1,8 +1,11 @@
 # Alessia Fella
 
-# 💫 About Me:
+# About Me:
 
-AI Specialist focused on NLP and Machine Learning, based in Italy.
+
+AI Specialist focused on NLP and Machine Learning, with hands-on experience from an industry internship. 
+Turning messy text data into practical insights.
+Based in Italy.
 
 - Featured project: [IT Support Ticket Classification with NLP](https://github.com/Alessiafella/nlp-ticket-classification)
 - Languages I speak: Italian · English · Spanish · German
